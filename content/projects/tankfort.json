@@ -1,0 +1,19 @@
+{
+  "title": "Tank Fort",
+  "subtitle": "Defend your fort, alone or with a friend",
+  "status": "soon",
+  "app_store_url": "",
+  "icon": "/uploads/tankfort/icon.jpg",
+  "color": "#2F6B4F",
+  "platforms": [
+    "iPhone",
+    "iPad"
+  ],
+  "cover": "",
+  "screenshots": [],
+  "description": "A tank arcade for iPhone and iPad. Hold off 20 enemy tanks on each of 35 stages and keep your fort standing. Play together with a friend on the same Wi‑Fi or through Game Center, or see how long you last in endless Survival.\n\nNo ads. The first world and Survival are free; PRO opens all stages and inviting a friend, once and for good.",
+  "privacy": "## In short\n\nTank Fort collects no personal data. No account, no ads, no analytics, no tracking. We, the developers, receive nothing about you or how you play.\n\n## Your data\n\nYour progress (unlocked stages, stars, best Survival score, tutorial hints already shown) and your sound and music settings are stored only on your iPhone or iPad. They are not sent anywhere, except your best Survival score if you use Game Center (see below). Deleting the game deletes them.\n\n## Playing with a friend nearby\n\nTo play together on the same Wi‑Fi, the game asks for access to your local network. The two devices find each other and connect directly; no server is involved. During the game they exchange only game data: button presses, the state of the battle and the chosen stage. To tell games apart, the list shows the device's model name, such as \"iPhone\", with a random number. Nothing is stored after the game ends. You can turn off local network access in iOS Settings → Privacy & Security → Local Network.\n\n## Game Center\n\nGame Center is optional and run by Apple. If you are signed in, the game uses it to invite a friend to play over the internet and to show the Survival leaderboard. Your best Survival score and your Game Center nickname are then shared with Apple and shown to other players according to your Game Center settings. We do not receive your Apple Account details. How Apple handles this data: [apple.com/legal/privacy](https://www.apple.com/legal/privacy/).\n\n## Purchases\n\nThe optional one-time PRO purchase is processed by Apple through the App Store. We never receive your name, email or payment details: the game only checks on your device whether PRO has been bought.\n\n## Crash reports\n\nIf you have chosen in iOS Settings to share analytics with app developers, Apple may send us anonymous crash and performance reports. They contain no personal information.\n\n## Children\n\nThe game is suitable for all ages. It collects no personal data from anyone, including children.\n\n## Changes\n\nIf this policy changes, we will update this page and the date above.\n\n## Contact\n\nQuestions? Write to [vkulikov.app@gmail.com](mailto:vkulikov.app@gmail.com).",
+  "privacy_updated": "2026-12-13",
+  "order": 2,
+  "hidden": false
+}
